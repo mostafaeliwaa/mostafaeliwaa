@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Mostafa Eliwa"/>
+</p>
+
+<p align="center">
   <a href="https://mostafaeliwaa.github.io/MostafaEliwa-s-Portfolio/">
     <img src="assets/terminal.svg" width="100%" alt="Mostafa Eliwa — AI Engineer"/>
   </a>
