@@ -22,6 +22,9 @@ AI Engineer from Egypt. I turn messy real-world data into AI systems that busine
 - **AI Tutor** at Remotely Academy
 - B.Sc. Computer Science (AI), Benha University, 2026
 
+**Now:** shipping an Arabic financial-statement OCR system for a financial-sector client, and growing FlowEra.
+**Open to:** freelance AI projects and full-time AI Engineer roles. Reach me at [mostafaeliwa954@gmail.com](mailto:mostafaeliwa954@gmail.com).
+
 ### Selected work
 
 | Project | |
