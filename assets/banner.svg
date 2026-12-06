@@ -1,38 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="190" viewBox="0 0 880 190">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b0d14"/>
-      <stop offset="1" stop-color="#10131d"/>
-    </linearGradient>
-    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#a5b4fc"/>
-      <stop offset="0.5" stop-color="#5eead4"/>
-      <stop offset="1" stop-color="#f9a8d4"/>
-    </linearGradient>
-    <radialGradient id="o1" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#818cf8" stop-opacity=".55"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></radialGradient>
-    <radialGradient id="o2" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".45"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
-    <radialGradient id="o3" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f9a8d4" stop-opacity=".35"/><stop offset="1" stop-color="#f9a8d4" stop-opacity="0"/></radialGradient>
-    <clipPath id="clip"><rect x="1" y="1" width="878" height="188" rx="16"/></clipPath>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity=".04"/></pattern>
-  </defs>
-  <style>
-    .a{animation:m1 14s ease-in-out infinite}.b{animation:m2 18s ease-in-out infinite}.c{animation:m3 16s ease-in-out infinite}
-    @keyframes m1{0%,100%{transform:translate(0,0)}50%{transform:translate(120px,20px)}}
-    @keyframes m2{0%,100%{transform:translate(0,0)}50%{transform:translate(-140px,-10px)}}
-    @keyframes m3{0%,100%{transform:translate(0,0)}50%{transform:translate(80px,-25px)}}
-    .name{font:700 50px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;letter-spacing:-1px}
-    .sub{font:500 15px 'JetBrains Mono',Consolas,monospace;fill:#cbd5e1;letter-spacing:.5px}
-    .fade{opacity:0;animation:f 1.2s .3s ease-out forwards}.fade2{opacity:0;animation:f 1.2s .9s ease-out forwards}
-    @keyframes f{to{opacity:1}}
-  </style>
-  <g clip-path="url(#clip)">
-    <rect width="880" height="190" fill="url(#bg)"/>
-    <rect width="880" height="190" fill="url(#grid)"/>
-    <ellipse class="a" cx="140" cy="40" rx="260" ry="150" fill="url(#o1)"/>
-    <ellipse class="b" cx="760" cy="150" rx="260" ry="150" fill="url(#o2)"/>
-    <ellipse class="c" cx="470" cy="200" rx="220" ry="110" fill="url(#o3)"/>
-  </g>
-  <rect x="1" y="1" width="878" height="188" rx="16" fill="none" stroke="#2a2f45"/>
-  <text x="440" y="98" text-anchor="middle" class="name fade" fill="url(#txt)">Mostafa Eliwa</text>
-  <text x="440" y="136" text-anchor="middle" class="sub fade2">AI ENGINEER  ·  LLMs  ·  RAG  ·  DOCUMENT AI  ·  COMPUTER VISION</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="170" viewBox="0 0 880 170">
+  <defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern></defs>
+  <style>.name{font:700 48px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;letter-spacing:-1px;fill:#f5f5f5}.sub{font:500 14px 'JetBrains Mono',Consolas,monospace;fill:#9a9a9a;letter-spacing:.5px}.fade{opacity:0;animation:f 1s .2s ease-out forwards}.fade2{opacity:0;animation:f 1s .7s ease-out forwards}.ln{transform-origin:440px 0;transform:scaleX(0);animation:g 1s 1s ease-out forwards}@keyframes f{to{opacity:1}}@keyframes g{to{transform:scaleX(1)}}</style>
+  <rect x="1" y="1" width="878" height="168" rx="16" fill="#0a0a0a" stroke="#2a2a2a"/>
+  <rect x="1" y="1" width="878" height="168" rx="16" fill="url(#grid)"/>
+  <text x="440" y="86" text-anchor="middle" class="name fade">Mostafa Eliwa</text>
+  <rect class="ln" x="400" y="102" width="80" height="2" rx="1" fill="#60a5fa"/>
+  <text x="440" y="132" text-anchor="middle" class="sub fade2">AI ENGINEER  ·  LLMs  ·  RAG  ·  DOCUMENT AI  ·  COMPUTER VISION</text>
 </svg>
