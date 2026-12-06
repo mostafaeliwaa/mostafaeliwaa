@@ -14,11 +14,13 @@
 <br>
 
 ```txt
-> I turn messy real-world data (scanned Arabic statements, sales sheets, ad campaigns)
-  into AI systems that businesses actually use.
+> I turn messy real-world data into AI systems
+  that businesses actually use.
 
-  freelance AI engineer · 2+ yrs        founder & team lead @ FlowEra
-  AI tutor @ Remotely Academy           B.Sc. CS (AI) · Benha University '26
+  ▸ freelance AI engineer · 2+ yrs
+  ▸ founder & team lead @ FlowEra
+  ▸ AI tutor @ Remotely Academy
+  ▸ B.Sc. CS (AI) · Benha University '26
 ```
 
 <h3 align="center">— selected work —</h3>
