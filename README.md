@@ -1,10 +1,6 @@
 <h1 align="center">Mostafa Eliwa</h1>
 
-<p align="center">
-  <a href="https://mostafaeliwaa.github.io/MostafaEliwa-s-Portfolio/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=800&color=E5E5E5&center=true&vCenter=true&width=600&lines=AI+Engineer;LLMs+%C2%B7+RAG+%C2%B7+Agents+%C2%B7+Fine-tuning;Arabic+Document+AI+%26+OCR;Founder+%40+FlowEra" alt="AI Engineer"/>
-  </a>
-</p>
+<p align="center"><b>AI Engineer</b> · LLMs · RAG · Arabic Document AI · Computer Vision</p>
 
 <p align="center">
   <a href="https://mostafaeliwaa.github.io/MostafaEliwa-s-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white"/></a>
@@ -62,11 +58,4 @@ AI Engineer from Egypt. I turn messy real-world data into AI systems that busine
   <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
   <img src="https://img.shields.io/badge/Gemini-000000?style=flat-square&logo=googlegemini&logoColor=white"/>
   <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white"/>
-</p>
-
-### Stats
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=mostafaeliwaa&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=a3a3a3&icon_color=ffffff&count_private=true&include_all_commits=true"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mostafaeliwaa&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=a3a3a3&langs_count=8"/>
 </p>
